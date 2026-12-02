@@ -61,6 +61,12 @@ cover/
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
+galeon.db
+galeon.db-shm
+galeon.db-wal
+*.db
+*.db-shm
+*.db-wal
 
 # Flask stuff:
 instance/
